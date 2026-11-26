@@ -5,3 +5,6 @@ lib
 tests/
 .envrc
 __pycache__
+
+# Ignore IDE files - nel
+.idea/
