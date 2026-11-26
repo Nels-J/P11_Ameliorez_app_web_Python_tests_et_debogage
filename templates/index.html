@@ -3,13 +3,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GUDLFT Registration</title>
+    <link rel="shortcut icon" type="image/png" href="{{  url_for('static', filename='favicon-96x96.png') }}" sizes="96x96" />
+    <link rel="shortcut icon" type="image/svg+xml" href="{{  url_for('static', filename='favicon.svg') }}" />
+    <link rel="shortcut icon" href="{{  url_for('static', filename='favicon.ico') }}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{{  url_for('static', filename='apple-touch-icon.png') }}" />
+    <meta name="apple-mobile-web-app-title" content="GUDLFT" />
+    <link rel="manifest" href="{{  url_for('static', filename='site.webmanifest') }}" />
 </head>
 <body>
     <h1>Welcome to the GUDLFT Registration Portal!</h1>
     Please enter your secretary email to continue:
     <form action="showSummary" method="post">
         <label for="email">Email:</label>
-        <input type="email" name="email" id=""/>
+        <input type="email" name="email" id=""/>  {#fixme: id should be "email" to match the label's "for" attribute#}
         <button type="submit">Enter</button>
     </form>
 </body>
