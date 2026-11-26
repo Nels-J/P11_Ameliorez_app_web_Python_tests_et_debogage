@@ -8,3 +8,9 @@ __pycache__
 
 # Ignore IDE files - nel
 .idea/
+
+# Ignore virtual environment
+.venv/
+
+# Ignore personal memos and notes
+nel_notes.md
