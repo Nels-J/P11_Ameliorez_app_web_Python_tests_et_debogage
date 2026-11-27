@@ -62,7 +62,9 @@ def purchase_places():
 
 
 # TODO: Add route for points display
-
+@app.route('/points')
+def display_points():
+    return render_template('points.html', clubs=clubs)
 
 @app.route('/logout')
 def logout():
